@@ -1,0 +1,12 @@
+# rag-from-scratch
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
+checkpoints/
+*.pth
+*.pt
